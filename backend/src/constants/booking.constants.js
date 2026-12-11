@@ -1,0 +1,7 @@
+export const BOOKING_STATUS = {
+  CONFIRMED: "CONFIRMED",
+  CANCELLED: "CANCELLED",
+};
+
+export const MIN_TICKETS_PER_BOOKING = 1;
+export const MAX_TICKETS_PER_BOOKING = 10;
